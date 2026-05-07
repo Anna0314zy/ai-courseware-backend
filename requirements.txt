@@ -1,0 +1,23 @@
+# FastAPI 核心依赖
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+python-multipart>=0.0.20
+
+# LangChain 生态
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.3.0
+langgraph>=0.2.0
+
+# 数据校验与配置
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
+
+# 异步HTTP请求（备用）
+httpx>=0.28.0
+
+# 类型提示扩展
+typing-extensions>=4.12.0
