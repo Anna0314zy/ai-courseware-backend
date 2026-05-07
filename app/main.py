@@ -107,6 +107,7 @@ async def root() -> dict:
         "docs": "/docs",
         "health": "/api/v1/courseware/health",
         "generate": "POST /api/v1/courseware/generate",
+        "generate_stream": "POST /api/v1/courseware/generate/stream",
     }
 
 
